@@ -1,34 +1,41 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="mini aplicación de carrito de compras">
-    <meta name="author" content="Nazar Ignacio">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="mini aplicación de carrito de compras" />
+    <meta name="author" content="Nazar Ignacio" />
     <title>Carrito</title>
-    <link rel="stylesheet" href="./style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-</head>
-<body>
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
     <header>
-        <h1>Carrito de compras</h1>
+      <h1>Carrito de compras</h1>
     </header>
     <main>
-        <section>
-            <form>
-                <div>
-                    <label for="nombre">Nombre del producto</label>
-                <input type="text" required>
-                </div>
-                <div>
-                    <label for="precio">Precio</label>
-                <input type="number" required>
-                </div>
-                <button>Agregar</button>
-            </form>
-        </section>
+      <section>
+        <form type="submit">
+          <div>
+            <label for="nombre">Nombre del producto</label>
+            <input type="text" id="nombre" required />
+          </div>
+          <div>
+            <label for="precio">Precio</label>
+            <input type="number" id="precio" required />
+          </div>
+          <button type="submit">Agregar</button>
+        </form>
+      </section>
+      <section>
+        <h2>Lista de productos</h2>
+        <ul id="lista"></ul>
+      </section>
     </main>
     <footer>&copy;Todos los derechos reservados</footer>
     <script src="./script.js"></script>
-</body>
+  </body>
 </html>
